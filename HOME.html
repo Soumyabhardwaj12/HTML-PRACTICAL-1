@@ -1,0 +1,127 @@
+<html>
+<head>
+    <title>My Website - Home</title>
+    <style>
+        * {
+            font-family: monospace;
+            padding: 8px;
+        }
+        h1 {
+            color: red;
+        }
+        h2, h3 {
+            color: purple;
+        }
+        #site-title {
+            color: navy;
+            text-align: center;
+        }
+        .highlight-text {
+            color: green;
+        }
+        ul li {
+            color: green;
+            background-color: beige;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+        ol li {
+            color: darkblue;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 id="site-title">Welcome to My Website</h1>
+    <h1>Home Page</h1>
+
+    <div>
+        <a href="about.html">Click here to go to About Page</a>
+    </div>
+
+    <hr>
+
+    <h2>About This Website</h2>
+    <p>
+        This is a <b>simple</b> two-page website. <br>
+        It shows the use of basic HTML tags like headings, paragraphs, lists and forms.
+    </p>
+
+    <h3>What Will You Find Here?</h3>
+    <p>
+        You will find information about the site and the person behind it.
+        <span class="highlight-text">Navigate using the link above!</span>
+    </p>
+
+    <hr>
+
+    <h2>My Hobbies</h2>
+
+    <h3>Ordered List (Roman Numerals)</h3>
+    <ol type="I">
+        <li>Reading Books</li>
+        <ol>
+            <li>Fiction</li>
+        </ol>
+        <li>Music</li>
+        <ol>
+            <li>Guitar</li>
+        </ol>
+        <li>Coding</li>
+        <ol>
+            <li>Web Development</li>
+        </ol>
+    </ol>
+
+    <h3>Unordered List</h3>
+    <ul>
+        <li>Listening to Music</li>
+        <li>Watching Movies</li>
+        <li>Travelling</li>
+    </ul>
+
+    <hr>
+
+    <h2>A Famous Quote</h2>
+    <pre>
+  "The best way to predict
+        the future is to create it."
+                        — Peter Drucker
+    </pre>
+
+    <hr>
+
+    <h2>Text Formatting</h2>
+    <p>
+        <b><i><u>This text is Bold, Italic and Underlined.</u></i></b>
+    </p>
+    <mark>This is highlighted text using the mark tag!</mark>
+
+    <hr>
+
+    <h2>A Car Image (Clickable)</h2>
+    <span>
+        <a href="https://www.google.com" target="_blank">
+            <img src="https://ds-prod.citroen.in/static-assets/ds-static/s3fs-public/2025-08/C3_X_HP_section_640x1120.jpg?gaw_sY7squ.6L52gCTPirZ9kyC9VqYeY" width="300" height="300" alt="Car Image">
+        </a>
+    </span>
+
+    <hr>
+
+    <h2>Login Form</h2>
+    <form>
+        <label for="username">Username : </label>
+        <input type="text" name="user" id="username" placeholder="Enter username"> <br><br>
+        <label for="password">Password : </label>
+        <input type="password" name="pass" id="password" placeholder="Enter password"> <br><br>
+        <input type="radio" name="gender" value="male"> Male
+        <input type="radio" name="gender" value="female"> Female <br><br>
+        <input type="submit" value="Login">
+    </form>
+
+    <hr>
+
+    <h3>Go to About Page</h3>
+    <a href="about.html">About Page →</a>
+
+</body>
+</html>
